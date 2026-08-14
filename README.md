@@ -1,6 +1,6 @@
 # Apartment Management System
 
-A modern apartment management system built with Laravel, React, and Inertia.js. 
+A modern apartment management system built with Laravel, React, and Inertia.js.
 This application helps manage rooms, track occupancy, and facilitate communication between residents and management.
 
 ## Features
@@ -80,7 +80,28 @@ php artisan test      # Run tests
 - **rooms**: Apartment rooms with occupancy tracking
 - **conversations**: Messaging between residents and management
 
+## Mail / OTP notes
+
+Use Mailtrap or a real SMTP provider for OTP emails.
+
+Example:
+```
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.mailtrap.io
+MAIL_PORT=2525
+MAIL_USERNAME=your_username
+MAIL_PASSWORD=your_password
+MAIL_ENCRYPTION=null
+MAIL_FROM_ADDRESS=example@example.com
+MAIL_FROM_NAME="${APP_NAME}"
+```
+
+If testing locally without SMTP, use:
+```
+MAIL_MAILER=log
+```
+
 ## License
 
 MIT License
-EOF
+
